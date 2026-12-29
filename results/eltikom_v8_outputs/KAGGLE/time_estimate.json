@@ -1,0 +1,14 @@
+{
+ "paysim": {
+  "sec_per_eval": 16.179654836654663,
+  "search_rows": 153416,
+  "search_fraud": 132,
+  "est_hours_all_searches": 8.988697131474813
+ },
+ "cc": {
+  "sec_per_eval": 151.22788166999817,
+  "search_rows": 136707,
+  "search_fraud": 263,
+  "est_hours_all_searches": 84.01548981666565
+ }
+}

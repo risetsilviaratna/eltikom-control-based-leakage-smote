@@ -4,8 +4,6 @@ This repository holds the code, the complete experiment outputs, and the figures
 
 > S. Ratna, M. Muflih, Arafat, Wagino, S. N. Ahda, N. Amalia, and A. L. Raznan, “Control-Based Evaluation of Leakage Tests and SMOTE Tuning for Payment Fraud Detection under Temporal Validation,” submitted to *Jurnal ELTIKOM: Jurnal Teknik Elektro, Teknologi Informasi dan Komputer* (revised version, Review Round 1).
 
-Recommended release tag for the revised submission: `eltikom-rev3`.
-
 The study asks two questions:
 
 - **RQ1:** Do a univariate screen and the *conditional incremental-information test* (CIIT) detect known leaks? Their detection and false-flag rates are measured on positive controls (post-transaction features, injected leaks, realistic leaks) and negative controls (noise and legitimate but predictive features).
@@ -68,6 +66,7 @@ The notebook checks the row and fraud counts and writes the checksums to `datase
 ### On Kaggle (recommended; this is how the reported results were produced)
 
 1. Create a new Kaggle notebook and upload `notebooks/fraud_detection_v10_eltikom_kaggle.ipynb` (File → Import Notebook).
+   (or download it from https://github.com/risetsilviaratna/eltikom-control-based-leakage-smote)
 2. **Add Input → Datasets:** `ealaxi/paysim1` and `mlg-ulb/creditcardfraud`. The notebook finds the files automatically.
 3. Settings: **Accelerator = None (CPU)**. Internet access is not needed.
 4. Optional smoke test: set `PRESET = "SMOKE"` in section 0. This takes minutes and writes to a separate `SMOKE` folder.
@@ -97,6 +96,8 @@ Kaggle stops a session after 12 h, so the notebook needs three sessions; it stop
 ### Locally
 
 ```bash
+git clone https://github.com/risetsilviaratna/eltikom-control-based-leakage-smote.git
+cd eltikom-control-based-leakage-smote
 pip install -r requirements.txt
 export ELTIKOM_INPUT_ROOT=/path/to/folder/with/the/two/csv/files
 export ELTIKOM_WORK_ROOT=/path/to/output/folder

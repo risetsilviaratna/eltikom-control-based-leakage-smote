@@ -1,0 +1,31 @@
+dataset,score,comparison,auc
+paysim,univariate,calibration positives vs negatives,0.8425925925925926
+paysim,univariate,all positives vs negatives,0.8055555555555556
+paysim,univariate,post-transaction vs candidates,0.575
+paysim,CIIT H,calibration positives vs negatives,0.7962962962962963
+paysim,CIIT H,all positives vs negatives,0.7472222222222222
+paysim,CIIT H,post-transaction vs candidates,0.575
+paysim,MI,calibration positives vs negatives,0.8333333333333333
+paysim,MI,all positives vs negatives,0.8166666666666668
+paysim,MI,post-transaction vs candidates,0.625
+paysim,tree_prauc,calibration positives vs negatives,0.8333333333333334
+paysim,tree_prauc,all positives vs negatives,0.7944444444444445
+paysim,tree_prauc,post-transaction vs candidates,0.625
+paysim,dropcol,calibration positives vs negatives,0.7129629629629629
+paysim,dropcol,all positives vs negatives,0.6944444444444444
+paysim,dropcol,post-transaction vs candidates,0.7000000000000001
+paysim,adv_auc,calibration positives vs negatives,0.5462962962962963
+paysim,adv_auc,all positives vs negatives,0.5
+paysim,adv_auc,post-transaction vs candidates,0.575
+cc,univariate,calibration positives vs negatives,0.96875
+cc,univariate,all positives vs negatives,0.853125
+cc,CIIT H,calibration positives vs negatives,0.875
+cc,CIIT H,all positives vs negatives,0.71875
+cc,MI,calibration positives vs negatives,0.8984375
+cc,MI,all positives vs negatives,0.790625
+cc,tree_prauc,calibration positives vs negatives,0.890625
+cc,tree_prauc,all positives vs negatives,0.7562500000000001
+cc,dropcol,calibration positives vs negatives,1.0
+cc,dropcol,all positives vs negatives,0.84375
+cc,adv_auc,calibration positives vs negatives,0.0859375
+cc,adv_auc,all positives vs negatives,0.25625000000000003
