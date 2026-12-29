@@ -1,0 +1,56 @@
+{
+ "paysim": {
+  "n": 6362620,
+  "fraud": 8213,
+  "cutoff": 355,
+  "train_n": 5113884,
+  "train_fraud": 3963,
+  "train_rate_pct": 0.07749491384630547,
+  "test_n": 1248736,
+  "test_fraud": 4250,
+  "test_rate_pct": 0.3403441560105579,
+  "tune_n": 3068330,
+  "tune_fraud": 2649,
+  "val_n": 2045554,
+  "val_fraud": 1314,
+  "block_fraud": [
+   200,
+   48,
+   234,
+   88,
+   182,
+   68,
+   188,
+   68,
+   156,
+   82
+  ]
+ },
+ "cc": {
+  "n": 284807,
+  "fraud": 492,
+  "cutoff": 145247.0,
+  "train_n": 227845,
+  "train_fraud": 417,
+  "train_rate_pct": 0.18301915776075842,
+  "test_n": 56962,
+  "test_fraud": 75,
+  "test_rate_pct": 0.1316667251852112,
+  "tune_n": 136707,
+  "tune_fraud": 263,
+  "val_n": 91138,
+  "val_fraud": 154,
+  "block_fraud": [
+   19,
+   67,
+   9,
+   3,
+   4,
+   10,
+   10,
+   9,
+   10,
+   13
+  ]
+ }
+}

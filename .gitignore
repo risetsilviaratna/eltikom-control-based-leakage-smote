@@ -1,0 +1,10 @@
+# raw datasets are not redistributed
+*.csv.zip
+PS_20174392719_1491204439457_log.csv
+creditcard.csv
+# notebook and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+# local smoke-test outputs
+**/SMOKE/

@@ -1,0 +1,59 @@
+{
+ "tag": "paysim_a_seed44",
+ "cfg": {
+  "s": 1,
+  "k": 5,
+  "r": 1.0,
+  "n": 100,
+  "d": null,
+  "m": "sqrt",
+  "l": 1,
+  "w": null
+ },
+ "seed": 44,
+ "cols": [
+  "type",
+  "amount",
+  "hour_of_day",
+  "isFlaggedFraud",
+  "oldbalanceOrg",
+  "oldbalanceDest",
+  "sender_is_zero",
+  "receiver_is_zero",
+  "is_merchant_dest",
+  "amount_to_balance_ratio",
+  "amount_exceeds_balance"
+ ],
+ "thr": 0.5,
+ "TP": 4232,
+ "FN": 18,
+ "FP": 67,
+ "TN": 1244419,
+ "recall_at_fpr": 0.9985882352941177,
+ "Precision": 0.98441498022796,
+ "Recall": 0.995764705882353,
+ "F1": 0.9900573166452217,
+ "F2": 0.9934738720127706,
+ "F3": 0.9946179698700321,
+ "MCC": 0.9900395408722916,
+ "ROC_AUC": 0.9999934028043328,
+ "PR_AUC": 0.998058092393226,
+ "n": 1248736,
+ "fraud": 4250,
+ "Precision_ci": [
+  0.9805527701530105,
+  0.9879603152842248
+ ],
+ "Recall_ci": [
+  0.9936930255290165,
+  0.9976275348275001
+ ],
+ "F2_ci": [
+  0.9916402040701433,
+  0.9951098306074727
+ ],
+ "MCC_ci": [
+  0.9878621321353896,
+  0.9920739669482777
+ ]
+}

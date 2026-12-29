@@ -1,0 +1,115 @@
+dataset,test,curve,tau,rate
+paysim,CIIT,Detection (positive controls),0.5,0.5555555555555556
+paysim,CIIT,Detection (positive controls),0.55,0.5555555555555556
+paysim,CIIT,Detection (positive controls),0.6,0.5555555555555556
+paysim,CIIT,Detection (positive controls),0.65,0.4444444444444444
+paysim,CIIT,Detection (positive controls),0.7,0.2222222222222222
+paysim,CIIT,Detection (positive controls),0.75,0.2222222222222222
+paysim,CIIT,Detection (positive controls),0.8,0.2222222222222222
+paysim,CIIT,Detection (positive controls),0.85,0.2222222222222222
+paysim,CIIT,Detection (positive controls),0.9,0.2222222222222222
+paysim,CIIT,Detection (positive controls),0.95,0.2222222222222222
+paysim,univariate,Detection (positive controls),0.6,0.8888888888888888
+paysim,univariate,Detection (positive controls),0.65,0.7777777777777778
+paysim,univariate,Detection (positive controls),0.7,0.7777777777777778
+paysim,univariate,Detection (positive controls),0.75,0.5555555555555556
+paysim,univariate,Detection (positive controls),0.8,0.5555555555555556
+paysim,univariate,Detection (positive controls),0.85,0.5555555555555556
+paysim,univariate,Detection (positive controls),0.9,0.5555555555555556
+paysim,univariate,Detection (positive controls),0.95,0.4444444444444444
+paysim,univariate,Detection (positive controls),0.98,0.3333333333333333
+paysim,CIIT,False flag (noise controls),0.5,0.0
+paysim,CIIT,False flag (noise controls),0.55,0.0
+paysim,CIIT,False flag (noise controls),0.6,0.0
+paysim,CIIT,False flag (noise controls),0.65,0.0
+paysim,CIIT,False flag (noise controls),0.7,0.0
+paysim,CIIT,False flag (noise controls),0.75,0.0
+paysim,CIIT,False flag (noise controls),0.8,0.0
+paysim,CIIT,False flag (noise controls),0.85,0.0
+paysim,CIIT,False flag (noise controls),0.9,0.0
+paysim,CIIT,False flag (noise controls),0.95,0.0
+paysim,univariate,False flag (noise controls),0.6,0.0
+paysim,univariate,False flag (noise controls),0.65,0.0
+paysim,univariate,False flag (noise controls),0.7,0.0
+paysim,univariate,False flag (noise controls),0.75,0.0
+paysim,univariate,False flag (noise controls),0.8,0.0
+paysim,univariate,False flag (noise controls),0.85,0.0
+paysim,univariate,False flag (noise controls),0.9,0.0
+paysim,univariate,False flag (noise controls),0.95,0.0
+paysim,univariate,False flag (noise controls),0.98,0.0
+paysim,CIIT,False flag (legitimate features),0.5,0.375
+paysim,CIIT,False flag (legitimate features),0.55,0.25
+paysim,CIIT,False flag (legitimate features),0.6,0.125
+paysim,CIIT,False flag (legitimate features),0.65,0.125
+paysim,CIIT,False flag (legitimate features),0.7,0.125
+paysim,CIIT,False flag (legitimate features),0.75,0.125
+paysim,CIIT,False flag (legitimate features),0.8,0.125
+paysim,CIIT,False flag (legitimate features),0.85,0.125
+paysim,CIIT,False flag (legitimate features),0.9,0.125
+paysim,CIIT,False flag (legitimate features),0.95,0.125
+paysim,univariate,False flag (legitimate features),0.6,0.875
+paysim,univariate,False flag (legitimate features),0.65,0.5
+paysim,univariate,False flag (legitimate features),0.7,0.25
+paysim,univariate,False flag (legitimate features),0.75,0.25
+paysim,univariate,False flag (legitimate features),0.8,0.25
+paysim,univariate,False flag (legitimate features),0.85,0.0
+paysim,univariate,False flag (legitimate features),0.9,0.0
+paysim,univariate,False flag (legitimate features),0.95,0.0
+paysim,univariate,False flag (legitimate features),0.98,0.0
+cc,CIIT,Detection (positive controls),0.5,0.75
+cc,CIIT,Detection (positive controls),0.55,0.75
+cc,CIIT,Detection (positive controls),0.6,0.5
+cc,CIIT,Detection (positive controls),0.65,0.5
+cc,CIIT,Detection (positive controls),0.7,0.5
+cc,CIIT,Detection (positive controls),0.75,0.5
+cc,CIIT,Detection (positive controls),0.8,0.5
+cc,CIIT,Detection (positive controls),0.85,0.5
+cc,CIIT,Detection (positive controls),0.9,0.5
+cc,CIIT,Detection (positive controls),0.95,0.5
+cc,univariate,Detection (positive controls),0.6,1.0
+cc,univariate,Detection (positive controls),0.65,1.0
+cc,univariate,Detection (positive controls),0.7,1.0
+cc,univariate,Detection (positive controls),0.75,1.0
+cc,univariate,Detection (positive controls),0.8,1.0
+cc,univariate,Detection (positive controls),0.85,1.0
+cc,univariate,Detection (positive controls),0.9,1.0
+cc,univariate,Detection (positive controls),0.95,0.75
+cc,univariate,Detection (positive controls),0.98,0.75
+cc,CIIT,False flag (noise controls),0.5,0.0
+cc,CIIT,False flag (noise controls),0.55,0.0
+cc,CIIT,False flag (noise controls),0.6,0.0
+cc,CIIT,False flag (noise controls),0.65,0.0
+cc,CIIT,False flag (noise controls),0.7,0.0
+cc,CIIT,False flag (noise controls),0.75,0.0
+cc,CIIT,False flag (noise controls),0.8,0.0
+cc,CIIT,False flag (noise controls),0.85,0.0
+cc,CIIT,False flag (noise controls),0.9,0.0
+cc,CIIT,False flag (noise controls),0.95,0.0
+cc,univariate,False flag (noise controls),0.6,0.0
+cc,univariate,False flag (noise controls),0.65,0.0
+cc,univariate,False flag (noise controls),0.7,0.0
+cc,univariate,False flag (noise controls),0.75,0.0
+cc,univariate,False flag (noise controls),0.8,0.0
+cc,univariate,False flag (noise controls),0.85,0.0
+cc,univariate,False flag (noise controls),0.9,0.0
+cc,univariate,False flag (noise controls),0.95,0.0
+cc,univariate,False flag (noise controls),0.98,0.0
+cc,CIIT,False flag (legitimate features),0.5,0.10714285714285714
+cc,CIIT,False flag (legitimate features),0.55,0.10714285714285714
+cc,CIIT,False flag (legitimate features),0.6,0.10714285714285714
+cc,CIIT,False flag (legitimate features),0.65,0.03571428571428571
+cc,CIIT,False flag (legitimate features),0.7,0.0
+cc,CIIT,False flag (legitimate features),0.75,0.0
+cc,CIIT,False flag (legitimate features),0.8,0.0
+cc,CIIT,False flag (legitimate features),0.85,0.0
+cc,CIIT,False flag (legitimate features),0.9,0.0
+cc,CIIT,False flag (legitimate features),0.95,0.0
+cc,univariate,False flag (legitimate features),0.6,0.75
+cc,univariate,False flag (legitimate features),0.65,0.6785714285714286
+cc,univariate,False flag (legitimate features),0.7,0.6071428571428571
+cc,univariate,False flag (legitimate features),0.75,0.5
+cc,univariate,False flag (legitimate features),0.8,0.42857142857142855
+cc,univariate,False flag (legitimate features),0.85,0.2857142857142857
+cc,univariate,False flag (legitimate features),0.9,0.21428571428571427
+cc,univariate,False flag (legitimate features),0.95,0.03571428571428571
+cc,univariate,False flag (legitimate features),0.98,0.0

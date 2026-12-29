@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "Control-Based Evaluation of Leakage Tests and SMOTE Tuning for Payment Fraud Detection under Temporal Validation — Code and Results"
+type: software
+version: eltikom-rev3
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: Ratna
+    given-names: Silvia
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - family-names: Muflih
+    given-names: M.
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - name: Arafat
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - name: Wagino
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - family-names: Ahda
+    given-names: Sofia Nur
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - family-names: Amalia
+    given-names: Norrika
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - family-names: Raznan
+    given-names: Akhmad Luthfan
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+preferred-citation:
+  type: article
+  title: "Control-Based Evaluation of Leakage Tests and SMOTE Tuning for Payment Fraud Detection under Temporal Validation"
+  journal: "Jurnal ELTIKOM: Jurnal Teknik Elektro, Teknologi Informasi dan Komputer"
+  status: submitted
+  authors:
+    - family-names: Ratna
+      given-names: Silvia
+    - family-names: Muflih
+      given-names: M.
+    - name: Arafat
+    - name: Wagino
+    - family-names: Ahda
+      given-names: Sofia Nur
+    - family-names: Amalia
+      given-names: Norrika
+    - family-names: Raznan
+      given-names: Akhmad Luthfan

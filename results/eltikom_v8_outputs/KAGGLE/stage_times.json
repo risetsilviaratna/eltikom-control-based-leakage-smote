@@ -1,0 +1,12 @@
+{
+ "Leakage tests": 3670.616510629654,
+ "SMOTE comparison": 512.5974922180176,
+ "Search comparison": 36468.65263271332,
+ "Final test evaluation": 1.0801074504852295,
+ "SHAP": 30.540316343307495,
+ "v10 leakage extensions": 0.0037026405334472656,
+ "v10 SMOTE extras": 2.480602979660034,
+ "v10 search extras": 0.5957655906677246,
+ "v10 test-period extras": 0.11737322807312012,
+ "v10 conditional permutations": 22398.365024089813
+}
